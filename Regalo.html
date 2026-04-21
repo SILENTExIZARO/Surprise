@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+
+/* Pantalla inicial */
+#index {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+/* Pantalla flor */
+#flor {
+  display: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- ===== INDEX ===== -->
+<div id="index">
+  <h1>🎁 Tengo algo para ti...</h1>
+  <button onclick="mostrarFlor()" style="padding:15px;font-size:18px;">
+    Abrir regalo ❤️
+  </button>
+</div>
+
+<!-- ===== FLOR ===== -->
+<div id="flor">
+  <h1>🌻 Feliz Cumpleaños Mi Amor 🌻</h1>
+  <p>Esto es solo una pequeña parte de lo mucho que significas para mí ❤️</p>
+
+  <!-- AQUÍ puedes pegar tu animación real si quieres mejorar luego -->
+</div>
+
+<script>
+function mostrarFlor() {
+  document.getElementById("index").style.display = "none";
+  document.getElementById("flor").style.display = "block";
+}
+</script>
+
+</body>
+</html>
